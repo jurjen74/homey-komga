@@ -1,0 +1,6 @@
+# Repository files the app doesn't need at runtime
+/api-docs.json
+/CODE_OF_CONDUCT.md
+/CONTRIBUTING.md
+/README.md
+/komga mono.svg
